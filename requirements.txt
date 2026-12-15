@@ -1,0 +1,12 @@
+# Python 3.10+
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+xgboost
+rdkit            # pip install rdkit (>=2023.9)
+PyTDC            # tải bộ DrugBank DDI
+torch            # cài theo hướng dẫn pytorch.org (CPU hoặc CUDA)
+jupyter
+tabulate
